@@ -111,7 +111,7 @@ class FileTest extends \Codeception\Test\Unit {
     }
     
     public function testGlob() {
-        $tmpDir = sys_get_temp_dir() . uniqid('str-glob-');
+        $tmpDir = sys_get_temp_dir() . DIRECTORY_SEPARATOR . uniqid('str-glob-');
         mkdir($tmpDir);
         touch("$tmpDir/test-1-1.txt");
         touch("$tmpDir/test-1-2.txt");
