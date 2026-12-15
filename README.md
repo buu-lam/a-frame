@@ -218,23 +218,23 @@ $this->assertSame('Good morning', (new Greeter($clock))->greet());
 
 ## Versioning
 
-Le numéro **majeur** correspond à la **version minimale de PHP** supportée :
+The **major** number is the **minimum supported PHP version**:
 
-| Série | PHP | Branche |
+| Series | PHP | Branch |
 |---|---|---|
-| `82.x` | 8.2 à 8.4 | `php8.2-4` / `master` |
+| `82.x` | 8.2 to 8.4 | `php8.2-4` / `master` |
 | `80.x` | 8.0+ | `php8.0` |
 | `74.x` | 7.4+ | `php7.4` |
 
-- Relever le PHP minimum = nouveau majeur (`82.x` devient `84.0.0` quand 8.4 devient le minimum).
-- Nouvelle fonctionnalité compatible = mineur ; correction = correctif.
-- Une rupture d'API sans changement de PHP minimum est évitée : on déprécie d'abord, on supprime au prochain majeur.
+- Raising the minimum PHP version means a new major (`82.x` becomes `84.0.0` when 8.4 becomes the minimum).
+- A new backward-compatible feature is a minor; a fix is a patch.
+- API breaks without a change of minimum PHP version are avoided: deprecate first, remove at the next major.
 
 ```bash
 composer require buu-lam/a-frame:^82.0
 ```
 
-Voir [CHANGELOG.md](CHANGELOG.md).
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## Tests
 
