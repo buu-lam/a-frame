@@ -216,6 +216,26 @@ $clock->method('date')->willReturn('09');
 $this->assertSame('Good morning', (new Greeter($clock))->greet());
 ```
 
+## Versioning
+
+Le numéro **majeur** correspond à la **version minimale de PHP** supportée :
+
+| Série | PHP | Branche |
+|---|---|---|
+| `82.x` | 8.2 à 8.4 | `php8.2-4` / `master` |
+| `80.x` | 8.0+ | `php8.0` |
+| `74.x` | 7.4+ | `php7.4` |
+
+- Relever le PHP minimum = nouveau majeur (`82.x` devient `84.0.0` quand 8.4 devient le minimum).
+- Nouvelle fonctionnalité compatible = mineur ; correction = correctif.
+- Une rupture d'API sans changement de PHP minimum est évitée : on déprécie d'abord, on supprime au prochain majeur.
+
+```bash
+composer require buu-lam/a-frame:^82.0
+```
+
+Voir [CHANGELOG.md](CHANGELOG.md).
+
 ## Tests
 
 ```bash
