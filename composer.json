@@ -17,7 +17,7 @@
         "phpspec/prophecy-phpunit": "^2"
     },
     "require": {
-        "php": ">=7.4",
+        "php": ">=8.0",
         "psr/container": "*"
     },
     "autoload": {
